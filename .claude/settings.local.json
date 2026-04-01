@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls /Users/mohamed/amroot/work/aws-work/genai/strands/.venv/bin/python*)"
+      "Bash(ls /Users/mohamed/amroot/work/aws-work/genai/strands/.venv/bin/python*)",
+      "Bash(gh auth:*)"
     ]
   }
 }
